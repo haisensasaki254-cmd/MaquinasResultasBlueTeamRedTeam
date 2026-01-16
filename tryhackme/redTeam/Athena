@@ -1,0 +1,35 @@
+Puertos detectado
+
+Discovered open port 21/tcp on 10.64.141.52
+Discovered open port 445/tcp on 10.64.141.52
+Discovered open port 22/tcp on 10.64.141.52
+Discovered open port 139/tcp on 10.64.141.52
+Discovered open port 3128/tcp on 10.64.141.52
+
+Information
+21/tcp   open  ftp          syn-ack
+
+Servicio name 
+vsftpd 3.0.5
+
+
+
+22/tcp   open  ssh          syn-ack
+
+
+139/tcp  open  netbios-ssn  syn-ack
+- Objetvio: Conexion entre distintos dispositivos en la red
+- Sistema operativo de funcionamiento: WIndows
+- Esta por obseleto hoy en dia. 
+- Pero esa por defecto hoy en dia habilitado en la mayoria de windows
+- En este caso se tiene un servicio de sesion 139 (por lo general corre en este puerto).
+- No tiene  ningun marco estandar o de formatos de datos estandar por lo cual puede sobrecargar la red.
+- No resulta practico para ser utilizado en redes de gran tamaño debido a que tiende a sobrecargar la red de manera facil (posible ataque de denegacion de servicios).
+
+
+
+
+445/tcp  open  microsoft-ds syn-ack
+3128/tcp open  squid-http   syn-ack
+3333/tcp open  dec-notes    syn-ack
+
